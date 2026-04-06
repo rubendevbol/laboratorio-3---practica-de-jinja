@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Inicio - Encuesta para desarrolladores </title>
+</head>
+<body>
+	<h1>Encuesta para Desarrolladores</h1>
+	<form action="{{url_for('proceso')}}" method="POST">
+		<label for="">Nombre</label>
+		<input type="text" name="nombre">
+		<br>
+		<p>Marca los lenguajes que usas:</p>
+		<input type="checkbox" name="lenguajes" value="python">Python <br>
+		<input type="checkbox" name="lenguajes" value="java">Java <br>
+		<input type="checkbox" name="lenguajes" value="kotlin">Kotlin <br>
+		<input type="checkbox" name="lenguajes" value="ruby">Ruby <br>
+
+		<input type="submit">
+	</form>
+</body>
+</html>

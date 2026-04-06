@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Salida del formulario</title>
+</head>
+<body>
+	<h1>Resultados de la Encuesta</h1>
+	<h2>Datos recibidos</h2>
+	<p><strong>Nombre: </strong> {{nombre}} </p>
+	{% if lenguajes %}
+	<p>Lenguajes usados:</p>
+	<ul>
+		{% for l in lenguajes %}
+		<li>{{l|upper}}</li>
+		{% endfor %}
+	</ul>
+	{% else %}
+	<p><strong>No selecciono lenguajes!!!</strong></p>
+	{% endif %}
+	<a href="{{url_for('index')}}">Volver a la encuesta</a>
+</body>
+</html>
